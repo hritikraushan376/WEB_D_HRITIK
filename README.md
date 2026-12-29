@@ -1,2 +1,3 @@
 # WEB-D-HRITIK
-HTML
+This my all assigment of html amd css
+
